@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.cache
+.cache/
+*.xlsx
+*.pptx
+artist_history.json
+trends_cache.json
+.claude/
